@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-ivory: #FBF8F3;
+  --surface: #FFFFFF;
+  --border-warm: #E8E1D5;
+  --indigo-midnight: #151A33;
+  --indigo-deep: #0E1226;
+  --amethyst: #5B45C8;
+  --amethyst-hover: #4A36AD;
+  --champagne: #D4AF5A;
+  --champagne-light: #F3E3B0;
+  --champagne-deep: #8A6A12;
+  --ink-primary: #1F1B2E;
+  --ink-muted: #6B6578;
+  --status-success: #138A5B;
+  --status-warning: #D98E04;
+  --status-danger: #C2334D;
+  --status-info: #2F6FDE;
+}
+
+@layer base {
+  body {
+    background-color: var(--bg-ivory);
+    color: var(--ink-primary);
+    font-family: 'Plus Jakarta Sans', 'Inter', 'Noto Sans Tamil', sans-serif;
+  }
+
+  h1, .font-display {
+    font-family: 'Fraunces', 'Playfair Display', 'Noto Sans Tamil', serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--amethyst);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

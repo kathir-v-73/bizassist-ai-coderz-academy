@@ -1,0 +1,19 @@
+{
+  "name": "bizassist-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BizAssist AI – AI-Powered Local Business Assistant (Coderz Academy AI Build Challenge)",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test": "npm --prefix backend test",
+    "lint": "npm --prefix backend run lint && npm --prefix frontend run lint",
+    "db:generate": "npm --prefix backend run db:generate",
+    "db:migrate": "npm --prefix backend run db:migrate",
+    "db:push": "npm --prefix backend run db:push",
+    "seed": "npm --prefix backend run seed",
+    "reset-demo": "npm --prefix backend run reset-demo",
+    "eval": "npm --prefix backend run eval"
+  }
+}
